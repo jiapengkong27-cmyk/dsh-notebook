@@ -18,3 +18,5 @@ notebook-*.json
 
 # Scratch scripts used during development
 _*.mjs
+# Built packages
+*.zip
