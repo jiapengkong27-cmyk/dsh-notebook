@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "学习笔记本",
+    "description": "把资料变成一个只谈这份资料的笔记本。上传 PDF、DOCX、TXT、Markdown、HTML、CSV 或 XLSX 后，插件按原始页码保存每一页；提问时只根据这些页作答，每个结论都标出【《资料名》第 N 页】，资料里没有的内容会直接说没有。每天在「记录」里写下学到的知识点，插件会按记忆曲线安排复习，并从今天的知识点和到期内容里出小测；「进度」会把掌握度、资料里还没记录的页和需要加强的地方画出来。入口在左侧列表的「笔记本」，Host 侧另有 notebook_list / notebook_lookup / notebook_page / notebook_progress 四个工具，普通对话也能查阅资料。数据保存在本机 ~/.dsh/notebook 下，不上传任何地方。"
+  }
+}

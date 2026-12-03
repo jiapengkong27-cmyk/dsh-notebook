@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Study notebook",
+    "description": "Turns your own materials into a notebook that talks only about them. Upload PDF, DOCX, TXT, Markdown, HTML, CSV or XLSX files and every page is kept with its original page number; answers cite 【Title, page N】 and say so when the materials do not cover a question. Record the points you studied each day and the plugin schedules their review, then generates a quiz from today's points plus what is due; the Progress tab shows mastery, pages with no study record yet, and the points that need work. Find it in the left sidebar as Notebook. Four Host tools (notebook_list, notebook_lookup, notebook_page, notebook_progress) let an ordinary conversation read the same materials. Data stays on this machine under ~/.dsh/notebook."
+  }
+}

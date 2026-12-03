@@ -1,0 +1,5 @@
+# dsh-notebook bundle patch: mounts the Host half, its four notebook tools and
+# the Client module (the left-sidebar entry plus the page it opens).
+- insert:
+    - id: notebook
+      name: 'dsh-notebook'
